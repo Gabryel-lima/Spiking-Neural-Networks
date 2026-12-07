@@ -12,6 +12,7 @@
 Thumbs.db
 *~
 *.swp
+*__pycache__
 
 # Arquivos locais do Claude Code
 .claude/
